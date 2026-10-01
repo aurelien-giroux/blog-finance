@@ -91,7 +91,7 @@ The same issue can be viewed as a problem of communication. Suppose an analyst h
 
 For a simple illustration, return to an investor choosing between cash and a fixed loan basket. Suppose the complete report affects that choice only by identifying whether a particular refinancing warning applies. Within each of those two categories, further details never change the preferred investment. A message stating whether the warning applies preserves the choice, although it leaves out almost all of the report. A summary that keeps the company descriptions and omits the warning can be more comprehensive and less useful.
 
-A summary earns its brevity by preserving what the decision needs. Change the investment menu, the investor's obligations or the opportunity to trade later, and yesterday's adequate summary may be inadequate. The original records should remain available for the questions that have not yet occurred to us.
+A short summary is adequate when it preserves what the decision needs. Change the investment menu, the investor's obligations or the opportunity to trade later, and yesterday's adequate summary may be inadequate. The original records should remain available for the questions that have not yet occurred to us.
 
 ## When a useful contract is missing
 
