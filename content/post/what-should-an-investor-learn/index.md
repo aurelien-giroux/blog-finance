@@ -13,8 +13,9 @@ links:
 categories:
   - Finance
   - Mathematics
-  - Data Science
 ---
+
+*The companion article [What Is an Oil Report Worth?](https://aurelien-giroux.github.io/blog-finance/p/what-is-an-oil-report-worth/) applies the argument of this essay to a single case, that of an investor with €1 million who is offered competing reports on oil supplies. The essay can be read without it.*
 
 In deciding how much to spend on the study of a company, a portfolio manager has good reason to take account of the sum that might eventually be invested in it. The difficulty, of course, is that one of the purposes of the study is to decide what that sum ought to be.
 

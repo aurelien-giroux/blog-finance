@@ -11,7 +11,6 @@ build:
 categories:
   - Finance
   - Mathematics
-  - Data Science
 ---
 
 How much could the supplier of a forecast of Middle Eastern oil exports charge an investor with €1 million to divide between oil producers, airlines and cash? In the calculation that follows, the answer depends in part on the terms offered by a competitor from whom the investor will buy nothing.
