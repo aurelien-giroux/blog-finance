@@ -408,7 +408,7 @@ By the symmetry of these particular forecasts, \(D(q\|p)=0.2\) bits too.
 Let \(f\) be a fixed fee from Stress to Resilience, paid on the same date as \(X\). Under expected-money valuation, with this claim assessed in isolation and before costs, Stress strictly prefers the trade when \(cD(p\|q)-f>0\). Resilience strictly prefers it when \(f+cD(q\|p)>0\). Thus both prefer trade exactly when
 
 $$
--cD(q\|p)<f<cD(p\|q).
+-cD(q\|p)\lt f\lt cD(p\|q).
 $$
 
 At either endpoint one side is indifferent. The interval in the example runs from −€2,000 to €2,000. Define the Jeffreys divergence by \(J(p,q)=D(p\|q)+D(q\|p)\). The interval width is \(cJ(p,q)\), here 0.4 bits multiplied by €10,000 per bit, or €4,000.

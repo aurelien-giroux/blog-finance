@@ -1,5 +1,4 @@
 baseurl = "https://aurelien-giroux.github.io/blog-finance/"
-languageCode = "fr-fr"
 locale = "fr-fr"
 title = "Aurélien Giroux"
 defaultContentLanguage = "fr"
